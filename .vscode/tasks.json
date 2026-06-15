@@ -2,29 +2,13 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Start Node Server",
+            "label": "Open with Live Server",
+            "command": "${command:liveServer.open}",
             "type": "shell",
-            "command": "node",
-            "args": ["${workspaceFolder}/server.js"],
-            "isBackground": true,
-            "runOn": "folderOpen",
-            "problemMatcher": {
-                "pattern": {
-                    "regexp": "^.*$",
-                    "file": 1,
-                    "location": 2,
-                    "message": 3
-                },
-                "background": {
-                    "activeOnStart": true,
-                    "beginsPattern": "^Serving HTTP.*",
-                    "endsPattern": "^.*$"
-                }
-            },
-            "presentation": {
-                "reveal": "silent"
+            "group": {
+                "kind": "build",
+                "isDefault": true
             }
         }
     ]
 }
-

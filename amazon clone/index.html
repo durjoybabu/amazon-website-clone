@@ -1,20 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Amazon Clone | Your One-Stop Shop</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="navbar">
-            <div class="nav-logo">
-                <div class="logo"></div>
-            </div>
+  <header>
+    <div class="nav-primary">
+      <div class="nav-logo">
+        <a href="#">amazon<span></span></a>
+      </div>
+      <div class="nav-location">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <span>Deliver to</span>
+          <strong>Bangladesh</strong>
         </div>
-    </header>
-   </div>
+      </div>
+      <div class="nav-search">
+        <div class="search-dropdown">
+          <span>All <i class="fas fa-chevron-down"></i></span>
+        </div>
+        <input type="text" class="search-input" placeholder="Search Amazon">
+        <button class="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="nav-language">
+        <i class="fas fa-globe"></i>
+        <span>EN</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="nav-signin">
+        <span>Hello, sign in</span>
+        <strong>Account & Lists <i class="fas fa-chevron-down"></i></strong>
+      </div>
+      <div class="nav-returns">
+        <span>Returns</span>
+        <strong>& Orders</strong>
+      </div>
+      <div class="nav-cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Cart</span>
+        <div class="cart-count">0</div>
+      </div>
+    </div>
+    <div class="nav-secondary">
+      <div class="nav-all">
+        <i class="fas fa-bars"></i> All
+      </div>
+      <a href="#">Today's Deals</a>
+      <a href="#">Customer Service</a>
+      <a href="#">Registry</a>
+      <a href="#">Gift Cards</a>
+      <a href="#">Sell</a>
+      <div class="nav-deals-highlight">
+        <i class="fas fa-tag"></i> Festive Offers
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Unlimited Deals & More</h2>
+      <p>Up to 70% off on electronics, fashion & daily essentials</p>
+      <button class="hero-btn">Shop now <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </section>
+  <main class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Today's Top Deals 🔥</h2>
+        <a href="#">See all offers <i class="fas fa-angle-right"></i></a>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/0/300/300" alt="Laptop">
+            <span class="deal-badge">-35%</span>
+          </div>
+          <div class="product-info">
+            <h3>Premium Ultrabook 14"</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>4.5 (2.1k)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$799.99</span>
+              <span class="old-price">$1299.99</span>
+            </div>
+            <p class="delivery">FREE Delivery <strong>Tomorrow</strong></p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/1/300/300" alt="Smartphone">
+            <span class="deal-badge">-20%</span>
+          </div>
+          <div class="product-info">
+            <h3>Galaxy AI Phone 5G</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>4.0 (1.2k)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$599.99</span>
+              <span class="old-price">$749.99</span>
+            </div>
+            <p class="delivery">FREE Delivery <strong>2 days</strong></p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/20/300/300" alt="Headphones">
+            <span class="deal-badge">-50%</span>
+          </div>
+          <div class="product-info">
+            <h3>Noise Cancelling Headphones</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>5.0 (853)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$89.99</span>
+              <span class="old-price">$179.99</span>
+            </div>
+            <p class="delivery">Prime <strong>FREE Delivery</strong></p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+        
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/42/300/300" alt="Smart Watch">
+            <span class="deal-badge">-30%</span>
+          </div>
+          <div class="product-info">
+            <h3>Fitness Tracker Pro</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>4.7 (1.9k)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$129.99</span>
+              <span class="old-price">$189.99</span>
+            </div>
+            <p class="delivery">FREE Delivery <strong>Wed, 22 Jun</strong></p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+       
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/26/300/300" alt="Kitchen Gadget">
+            <span class="deal-badge">-45%</span>
+          </div>
+          <div class="product-info">
+            <h3>Air Fryer 5.8L</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>4.2 (3.2k)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$89.99</span>
+              <span class="old-price">$159.99</span>
+            </div>
+            <p class="delivery">Free with <strong>Prime</strong></p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+       
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/96/300/300" alt="Books set">
+            <span class="deal-badge">-60%</span>
+          </div>
+          <div class="product-info">
+            <h3>Bestseller Fiction Box Set</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>4.9 (876)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$27.99</span>
+              <span class="old-price">$69.99</span>
+            </div>
+            <p class="delivery">In Stock</p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+        
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/39/300/300" alt="Wireless Keyboard">
+            <span class="deal-badge">-15%</span>
+          </div>
+          <div class="product-info">
+            <h3>Mechanical RGB Keyboard</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>4.3 (1.1k)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$49.99</span>
+              <span class="old-price">$59.99</span>
+            </div>
+            <p class="delivery">FREE Delivery</p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+
+        
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://picsum.photos/id/155/300/300" alt="Men's Jacket">
+            <span class="deal-badge">-25%</span>
+          </div>
+          <div class="product-info">
+            <h3>Winter Parka Jacket</h3>
+            <div class="rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+              <span>4.4 (648)</span>
+            </div>
+            <div class="price">
+              <span class="current-price">$79.99</span>
+              <span class="old-price">$109.99</span>
+            </div>
+            <p class="delivery">Prime <strong>FREE Returns</strong></p>
+            <button class="add-to-cart">Add to Cart <i class="fas fa-cart-plus"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="promo-banner">
+      <div class="promo-text">
+        <i class="fas fa-clock"></i> Lightning Deals ending soon! <strong>Up to 70% off</strong>
+      </div>
+      <button class="promo-btn">Grab Now →</button>
+    </div>
+  </main>
+
+  
+  <footer>
+    <div class="back-to-top">
+      <a href="#">Back to top</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Get to Know Us</h4>
+        <a href="#">About Amazon</a>
+        <a href="#">Careers</a>
+        <a href="#">Investor Relations</a>
+        <a href="#">Amazon Science</a>
+      </div>
+      <div class="footer-col">
+        <h4>Make Money with Us</h4>
+        <a href="#">Sell products</a>
+        <a href="#">Sell on Amazon Business</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Advertise Your Products</a>
+      </div>
+      <div class="footer-col">
+        <h4>Amazon Payment Products</h4>
+        <a href="#">Amazon Rewards Visa</a>
+        <a href="#">Shop with Points</a>
+        <a href="#">Reload Your Balance</a>
+        <a href="#">Amazon Currency Converter</a>
+      </div>
+      <div class="footer-col">
+        <h4>Let Us Help You</h4>
+        <a href="#">Your Account</a>
+        <a href="#">Returns Centre</a>
+        <a href="#">100% Purchase Protection</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <div class="footer-logo">amazon<span></span></div>
+    </div>
+  </footer>
+
 </body>
 </html>
